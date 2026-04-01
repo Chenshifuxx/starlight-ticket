@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 星光音乐节 - 引力波票务</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans SC', system-ui, sans-serif;
+        }
+        
+        .gravity-header {
+            background: linear-gradient(90deg, #0a0a0a, #1a1a1a);
+        }
+        
+        .ticket-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .ticket-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(90deg, #000000, #333333);
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #222222, #444444);
+        }
+        
+        .qr-code {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+            border: 14px solid #1f1f1f;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+
+    <!-- 顶部横幅 -->
+    <div class="gravity-header py-8 shadow-2xl">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <div class="flex items-center gap-4">
+                        <div class="text-5xl">🌌</div>
+                        <div>
+                            <h1 class="text-4xl md:text-5xl font-bold tracking-tighter">2026 星光音乐节</h1>
+                            <p class="text-amber-400 mt-1 text-xl font-medium">引力波票务 · 官方授权</p>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-lg">
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">📅</span>
+                            <div>
+                                <p class="text-sm text-zinc-500">演出时间</p>
+                                <p class="font-semibold">2026年5月1日 - 3日 19:30</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">📍</span>
+                            <div>
+                                <p class="text-sm text-zinc-500">演出地点</p>
+                                <p class="font-semibold">北京 · 国家体育场（鸟巢）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-right">
+                    <div class="text-4xl font-bold tracking-widest text-white">引力波票务</div>
+                    <div class="text-xs text-zinc-500">GRAVITY WAVE TICKETS</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- 左侧亮点 -->
+            <div class="lg:col-span-4">
+                <div class="sticky top-8">
+                    <h2 class="text-4xl font-bold mb-6 flex items-center gap-3">
+                        <span class="text-amber-400">✦</span> 活动亮点
+                    </h2>
+                    <div class="bg-zinc-900 rounded-3xl p-8 space-y-8">
+                        <div class="flex gap-5">
+                            <div class="text-5xl">🎤</div>
+                            <div>
+                                <p class="text-2xl font-semibold">周杰伦 × 五月天 梦幻联唱</p>
+                                <p class="text-zinc-400 mt-2">经典金曲现场重现</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5">
+                            <div class="text-5xl">🌌</div>
+                            <div>
+                                <p class="text-2xl font-semibold">巨型无人机 + 烟火秀</p>
+                                <p class="text-zinc-400 mt-2">全场沉浸式视觉盛宴</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5">
+                            <div class="text-5xl">🍸</div>
+                            <div>
+                                <p class="text-2xl font-semibold">星光美食区</p>
+                                <p class="text-zinc-400 mt-2">50+ 精选美食摊位</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="mt-10 text-zinc-400 leading-relaxed text-lg">
+                        引力波票务独家呈现 —— 2026最值得期待的音乐盛会，在鸟巢与万千乐迷共赴星光之约。
+                    </p>
+                </div>
+            </div>
+            
+            <!-- 右侧轮播 -->
+            <div class="lg:col-span-8">
+                <div class="swiper-container rounded-3xl overflow-hidden shadow-2xl border border-zinc-800">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="https://picsum.photos/id/1015/1600/900" class="w-full h-[520px] object-cover" alt="海报1"></div>
+                        <div class="swiper-slide"><img src="https://picsum.photos/id/133/1600/900" class="w-full h-[520px] object-cover" alt="海报2"></div>
+                        <div class="swiper-slide"><img src="https://picsum.photos/id/1005/1600/900" class="w-full h-[520px] object-cover" alt="海报3"></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev text-white"></div>
+                    <div class="swiper-button-next text-white"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 票务选择 -->
+    <div class="max-w-7xl mx-auto px-6 pb-20">
+        <h2 class="text-4xl font-bold mb-10 flex items-center gap-3">
+            <span class="text-amber-400">🎟️</span> 票务选择
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- 票种1 -->
+            <div class="ticket-card bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
+                <div class="p-8">
+                    <span class="px-5 py-1.5 bg-amber-400 text-black text-sm font-bold rounded-3xl">早鸟特惠</span>
+                    <h3 class="text-3xl font-bold mt-6">普通看台票</h3>
+                    <p class="text-zinc-400 mt-2">视野良好 · 标准座位</p>
+                    <div class="mt-10 text-5xl font-bold">¥ <span class="text-6xl">280</span></div>
+                </div>
+                <div class="bg-black/50 px-8 py-6">
+                    <button onclick="showWeChatModal()" 
+                            class="w-full btn-primary text-white font-bold text-lg py-6 rounded-3xl hover:scale-105 transition-all">
+                        立即联系微信购票
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 票种2 -->
+            <div class="ticket-card bg-zinc-900 rounded-3xl overflow-hidden border border-amber-400/30 relative">
+                <div class="absolute -top-3 right-6 bg-amber-400 text-black text-xs font-bold px-6 py-2 rounded-3xl">推荐</div>
+                <div class="p-8">
+                    <span class="px-5 py-1.5 bg-red-500 text-white text-sm font-bold rounded-3xl">VIP区</span>
+                    <h3 class="text-3xl font-bold mt-6">贵宾近距离票</h3>
+                    <p class="text-zinc-400 mt-2">A区前排 · 赠送周边</p>
+                    <div class="mt-10 text-5xl font-bold">¥ <span class="text-6xl">680</span></div>
+                </div>
+                <div class="bg-black/50 px-8 py-6">
+                    <button onclick="showWeChatModal()" 
+                            class="w-full btn-primary text-white font-bold text-lg py-6 rounded-3xl hover:scale-105 transition-all">
+                        立即联系微信购票
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 票种3 -->
+            <div class="ticket-card bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
+                <div class="p-8">
+                    <span class="px-5 py-1.5 bg-purple-600 text-white text-sm font-bold rounded-3xl">尊享</span>
+                    <h3 class="text-3xl font-bold mt-6">VIP豪华套票</h3>
+                    <p class="text-zinc-400 mt-2">专属通道 + 后台合影</p>
+                    <div class="mt-10 text-5xl font-bold">¥ <span class="text-6xl">1280</span></div>
+                </div>
+                <div class="bg-black/50 px-8 py-6">
+                    <button onclick="showWeChatModal()" 
+                            class="w-full btn-primary text-white font-bold text-lg py-6 rounded-3xl hover:scale-105 transition-all">
+                        立即联系微信购票
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部信息 -->
+    <footer class="bg-black py-16 border-t border-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-zinc-400">
+                <div>
+                    <h4 class="text-xl font-bold mb-4 text-white">主办方</h4>
+                    <p>北京星光文化传媒有限公司</p>
+                    <p class="text-sm mt-2">引力波票务 · 官方授权平台</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4 text-white">联系方式</h4>
+                    <p>微信客服： <span class="text-amber-400 font-medium">Planwzw</span></p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4 text-white">活动须知</h4>
+                    <ul class="text-sm space-y-1">
+                        <li>• 实名制入场，请携带身份证</li>
+                        <li>• 禁止携带专业摄影设备</li>
+                        <li>• 票品一经售出，恕不退换</li>
+                        <li>• 请提前1小时到场</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center text-zinc-600 text-sm mt-16">
+                本页面为静态演示页 · 引力波票务黑色高级主题
+            </div>
+        </div>
+    </footer>
+
+    <!-- 微信二维码弹窗 -->
+    <div id="wechatModal" onclick="if(event.target.id==='wechatModal') hideWeChatModal()" 
+         class="hidden fixed inset-0 bg-black/90 z-[10000] flex items-center justify-center">
+        <div class="bg-zinc-900 rounded-3xl max-w-md w-full mx-4 overflow-hidden">
+            <div class="p-10 text-center">
+                <!-- 你的真实二维码图片 -->
+                <img src="ba6d1ec2c68129a0b625d69b9fa1ca12.jpg" 
+                     alt="Planwzw 微信二维码" 
+                     class="qr-code mx-auto w-72 h-72 object-contain rounded-2xl">
+                
+                <h3 class="text-2xl font-bold mt-8 text-white">添加客服微信购票</h3>
+                <p class="text-zinc-400 mt-3">微信号：<span class="font-mono text-amber-400">Planwzw</span></p>
+                
+                <div class="mt-10 space-y-4">
+                    <button onclick="hideWeChatModal()" 
+                            class="w-full py-5 border border-zinc-700 rounded-3xl text-zinc-300 font-medium hover:bg-zinc-800 transition">
+                        我已扫码添加
+                    </button>
+                    <a href="weixin://dl/chat?Planwzw" 
+                       class="block w-full py-5 bg-white text-black font-bold rounded-3xl hover:bg-zinc-100 transition">
+                        打开微信添加好友
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            new Swiper('.swiper-container', {
+                loop: true,
+                autoplay: { delay: 4500, disableOnInteraction: false },
+                pagination: { el: '.swiper-pagination', clickable: true },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                }
+            });
+            
+            console.log('%c🌌 引力波票务页面加载完成', 'color:#fbbf24; font-size:14px');
+        };
+
+        function showWeChatModal() {
+            document.getElementById('wechatModal').classList.remove('hidden');
+            document.getElementById('wechatModal').classList.add('flex');
+        }
+        
+        function hideWeChatModal() {
+            const modal = document.getElementById('wechatModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
+</body>
+</html>
